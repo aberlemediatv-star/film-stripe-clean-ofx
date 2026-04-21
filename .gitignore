@@ -1,0 +1,8 @@
+.DS_Store
+*.xcuserstate
+
+# FilmStripeClean — build & distribution (do not commit binaries)
+FilmStripeCleanPlugin/*.o
+FilmStripeCleanPlugin/*.ofx
+FilmStripeCleanPlugin/FilmStripeClean.ofx.bundle/
+FilmStripeCleanPlugin/dist/
